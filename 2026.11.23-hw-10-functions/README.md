@@ -20,8 +20,6 @@ This folder contains 9 function tasks.
 | 312 |            [Fibonacci numbers](https://informatics.mccme.ru/mod/statements/view.php?id=277&chapterid=312#1)            |   ✅   | [🔗](https://github.com/Kwullisimo/spbu/tree/main/2026.11.23-hw-10-functions/312/main.c) |
 | 313 |          [Binomial coefficients](https://informatics.mccme.ru/mod/statements/view.php?id=277&chapterid=313#1)          |   ✅   | [🔗](https://github.com/Kwullisimo/spbu/tree/main/2026.11.23-hw-10-functions/313/main.c) |
 
-|
-
 ---
 
 ![Meme](https://i.pinimg.com/736x/6d/da/97/6dda97f4c81d8fa4ba8333787c26a8f9.jpg)
