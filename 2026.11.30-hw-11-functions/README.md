@@ -10,7 +10,7 @@ In process.
 
 | No. |         Task          | Status |                                         Source                                         |
 | :-: | :-------------------: | :----: | :------------------------------------------------------------------------------------: |
-|  1  | Operations with array |   ⏳   | [🔗](https://github.com/Kwullisimo/spbu/blob/main/2026.11.16-hw-11-functions/1/main.c) |
+|  1  | Operations with array |   ⏳   | [🔗](https://github.com/Kwullisimo/spbu/blob/main/2026.11.30-hw-11-functions/1/main.c) |
 
 ---
 
