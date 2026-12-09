@@ -12,14 +12,14 @@ void sortArray(int* arr, int len);
 
 int main(int argc, char** argv)
 {
- srand(time(0));
- int n = 0; scanf("%d", &n);
- int* a = initArray(n);
- printArray(a, n);
- randomizeArray(a, n, 10, 99);
- printArray(a, n);
- sortArray(a, n);
- printArray(a, n);
- free(a); a = NULL;
- return 0;
+    srand(time(0));
+    int n = 0; scanf("%d", &n);
+    int* a = initArray(n);
+    printArray(a, n);
+    randomizeArray(a, n, 10, 99);
+    printArray(a, n);
+    sortArray(a, n);
+    printArray(a, n);
+    free(a); a = NULL;
+    return 0;
 }
