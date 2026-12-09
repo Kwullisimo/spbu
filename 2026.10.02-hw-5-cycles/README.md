@@ -10,19 +10,13 @@ In this folder containig solution 3 task with cycles.
 
 # 📚 Homeworks
 
-|  №   |                                                    Task                                                     | Satus |                                        Link                                        |
-| :--: | :---------------------------------------------------------------------------------------------------------: | :---: | :--------------------------------------------------------------------------------: |
-|  1  | Sum & factorial |  ✅   | [🔗](https://github.com/Kwullisimo/spbu/tree/main/2026.10.02-hw-5-cycles/1/main.c) |
-|  2  | Table of multiplication |  ✅   |  [🔗](https://github.com/Kwullisimo/spbu/tree/main/2026.10.02-hw-5-cycles/2/main.c)  |
-| 5   | Fizz-Buzz |  ✅   | [🔗](https://github.com/Kwullisimo/spbu/tree/main/2026.10.02-hw-5-cycles/5/main.c) |
+✅ - Completed • ⏳ - In progress • ❌ - Not started
 
----
-
-### 💡 Statuses
-
-- ✅ - Completed
-- ⏳ - In progress
-- ❌ - Not started
+|  №  |          Task           | Satus |                                        Link                                        |
+| :-: | :---------------------: | :---: | :--------------------------------------------------------------------------------: |
+|  1  |     Sum & factorial     |  ✅   | [🔗](https://github.com/Kwullisimo/spbu/tree/main/2026.10.02-hw-5-cycles/1/main.c) |
+|  2  | Table of multiplication |  ✅   | [🔗](https://github.com/Kwullisimo/spbu/tree/main/2026.10.02-hw-5-cycles/2/main.c) |
+|  5  |        Fizz-Buzz        |  ✅   | [🔗](https://github.com/Kwullisimo/spbu/tree/main/2026.10.02-hw-5-cycles/5/main.c) |
 
 ---
 

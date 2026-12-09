@@ -10,19 +10,13 @@ In this folder containing 3 methods to output number PI.
 
 # 📚 Homeworks
 
+✅ - Completed • ⏳ - In progress • ❌ - Not started
+
 | Version |       Method        | Status |                                        Link                                        |
 | :-----: | :-----------------: | :----: | :--------------------------------------------------------------------------------: |
 |    1    | Solution from Codex |   ✅   | [🔗](https://github.com/Kwullisimo/spbu/blob/main/2026.09.11-hw-2-pi/pi_v1/main.c) |
 |    2    |    ASCII -> XOR     |   ✅   | [🔗](https://github.com/Kwullisimo/spbu/blob/main/2026.09.11-hw-2-pi/pi_v2/main.c) |
 |    3    |    Taylor series    |   ✅   | [🔗](https://github.com/Kwullisimo/spbu/blob/main/2026.09.11-hw-2-pi/pi_v3/main.c) |
-
----
-
-### 💡 Statuses
-
-- ✅ - Completed
-- ⏳ - In progress
-- ❌ - Not starteddsds
 
 ---
 
