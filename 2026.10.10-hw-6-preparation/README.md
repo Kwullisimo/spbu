@@ -23,7 +23,7 @@ In this folder containig 10 tasks-preparation to first test on C-programming.
 | 321  |        [Sum - 2](https://informatics.mccme.ru/mod/statements/view.php?id=278&chapterid=321#1)        |  ✅   | [🔗](https://github.com/Kwullisimo/spbu/tree/main/2026.10.10-hw-6-preparation/3077/main.c) |
 | 338  |    [Reverse number](https://informatics.mccme.ru/mod/statements/view.php?id=280&chapterid=338#1)     |  ✅   | [🔗](https://github.com/Kwullisimo/spbu/tree/main/2026.10.10-hw-6-preparation/338/main.c)  |
 | 346  |    [Counting number](https://informatics.mccme.ru/mod/statements/view.php?id=280&chapterid=346#1)    |  ✅   | [🔗](https://github.com/Kwullisimo/spbu/tree/main/2026.10.10-hw-6-preparation/346/main.c)  |
-| 2950 |    [Конец уроков](https://informatics.mccme.ru/mod/statements/view.php?id=2296&chapterid=2950#1)     |  ❌   | [🔗](https://github.com/Kwullisimo/spbu/tree/main/2026.10.10-hw-6-preparation/2950/main.c) |
+| 2950 |    [End of lessons](https://informatics.mccme.ru/mod/statements/view.php?id=2296&chapterid=2950#1)     |  ❌   | [🔗](https://github.com/Kwullisimo/spbu/tree/main/2026.10.10-hw-6-preparation/2950/main.c) |
 | 2952 |   [Time difference](https://informatics.mccme.ru/mod/statements/view.php?id=2296&chapterid=2952#1)   |  ✅   | [🔗](https://github.com/Kwullisimo/spbu/tree/main/2026.10.10-hw-6-preparation/2952/main.c) |
 | 3074 |   [Fibonacci number](https://informatics.mccme.ru/mod/statements/view.php?id=249&chapterid=3074#1)   |  ✅   | [🔗](https://github.com/Kwullisimo/spbu/tree/main/2026.10.10-hw-6-preparation/3074/main.c) |
 | 3077 |   [Maximum number](https://informatics.mccme.ru/mod/statements/view.php?id=2585&chapterid=3077#1)    |  ✅   | [🔗](https://github.com/Kwullisimo/spbu/tree/main/2026.10.10-hw-6-preparation/3077/main.c) |
